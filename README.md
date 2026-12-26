@@ -1,0 +1,2 @@
+# duck.com
+good
